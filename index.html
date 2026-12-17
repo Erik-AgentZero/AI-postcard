@@ -1157,7 +1157,7 @@ function getPersonalGreeting() {
   const name = $("recipientName").value.trim();
 
   if (name) {
-    return `Дорогой${getGender() === "female" ? "ая" : ""} ${name}!`;
+    return `Дорог${getGender() === "female" ? "ая" : "ой"} ${name}!`;
   }
 
   const greetings = {
